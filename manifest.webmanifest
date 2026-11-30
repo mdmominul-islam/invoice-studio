@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Invoice Studio — Free Invoice Generator",
   "short_name": "Invoice Studio",
-  "description": "Invoice Studio v1.0.1 — create and print professional invoices online.",
+  "description": "Invoice Studio v1.0.2 — create professional invoices with your own business logo.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

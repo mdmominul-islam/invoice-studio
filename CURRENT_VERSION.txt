@@ -1,0 +1,4 @@
+CURRENT VERSION: 1.1.0
+SOURCE OF TRUTH: main branch
+LIVE WEBSITE: https://mdmominul-islam.github.io/invoice-studio/
+LATEST RELEASE: https://github.com/mdmominul-islam/invoice-studio/releases/latest

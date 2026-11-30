@@ -1,13 +1,13 @@
 {
   "id": "./",
-  "name": "Invoice Studio — Professional Invoice Generator",
+  "name": "Invoice Studio — Advanced Invoice Generator",
   "short_name": "Invoice Studio",
-  "description": "Invoice Studio v1.1.0 — six invoice templates, logo and QR uploads, rich terms and PDF export.",
+  "description": "Version 1.2.0 — split-screen live A4 invoice editor, six templates, custom colours, GST and bank details.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f3f7f4",
-  "theme_color": "#123b35",
+  "background_color": "#f4f6f3",
+  "theme_color": "#f4f6f3",
   "icons": [
     { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },

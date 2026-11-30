@@ -1,102 +1,99 @@
 # Invoice Studio
 
-> **LATEST / CURRENT VERSION: v1.1.0**  
-> **The newest code is always on the `main` branch.** Open the green **Code** tab and make sure the branch selector says `main`. Do not use old release tags or old downloaded ZIP files when you want the latest source.
+> **LATEST / CURRENT VERSION: v1.2.0 — ADVANCED INVOICE EDITION**  
+> The newest source code is always on the `main` branch. Older releases are preserved as history.
 
-[![Open latest source on main](https://img.shields.io/badge/SOURCE-main%20%7C%20LATEST-success?style=for-the-badge)](https://github.com/mdmominul-islam/invoice-studio/tree/main)
-[![Latest release](https://img.shields.io/badge/RELEASE-v1.1.0-blue?style=for-the-badge)](https://github.com/mdmominul-islam/invoice-studio/releases/tag/v1.1.0)
-[![Live website](https://img.shields.io/badge/WEBSITE-LIVE-brightgreen?style=for-the-badge)](https://mdmominul-islam.github.io/invoice-studio/)
+[![LATEST SOURCE](https://img.shields.io/badge/SOURCE-main%20%7C%20LATEST-success?style=for-the-badge)](https://github.com/mdmominul-islam/invoice-studio/tree/main)
+[![CURRENT RELEASE](https://img.shields.io/badge/RELEASE-v1.2.0-blue?style=for-the-badge)](https://github.com/mdmominul-islam/invoice-studio/releases/tag/v1.2.0)
+[![LIVE WEBSITE](https://img.shields.io/badge/WEBSITE-LIVE-brightgreen?style=for-the-badge)](https://mdmominul-islam.github.io/invoice-studio/)
 
-Invoice Studio is a responsive invoice generator for the web and Windows. Choose from six invoice layouts, add your business logo and payment QR code, format terms and notes, preview changes live, and print or save an A4 invoice as PDF. No account or backend is required.
+Invoice Studio is a responsive invoice generator for web browsers and Windows. It features a split-screen editor and live A4 preview, six invoice layouts, custom template colours, business and client tax details, payment information, logo and QR uploads, rich terms and PDF printing.
 
-## Quick links — current version
+## Quick links
 
-| What you need | Open |
+| Need | Link |
 |---|---|
-| **Latest source code (always use this)** | [main branch](https://github.com/mdmominul-islam/invoice-studio/tree/main) |
+| **Latest source code** | [main branch](https://github.com/mdmominul-islam/invoice-studio/tree/main) |
 | **Live website** | [Open Invoice Studio](https://mdmominul-islam.github.io/invoice-studio/) |
-| **Latest Windows installer** | [Download from Releases](https://github.com/mdmominul-islam/invoice-studio/releases/latest) |
-| **Current release v1.1.0** | [Release notes and files](https://github.com/mdmominul-islam/invoice-studio/releases/tag/v1.1.0) |
-| Older versions | [Release history](https://github.com/mdmominul-islam/invoice-studio/releases) |
+| **Latest Windows installer** | [GitHub Releases — latest](https://github.com/mdmominul-islam/invoice-studio/releases/latest) |
+| **Current release v1.2.0** | [Release notes and installer](https://github.com/mdmominul-islam/invoice-studio/releases/tag/v1.2.0) |
+| **Version history** | [All releases](https://github.com/mdmominul-islam/invoice-studio/releases) |
+| **Build / deployment status** | [GitHub Actions](https://github.com/mdmominul-islam/invoice-studio/actions) |
 
-## How to find the updated code in GitHub
+## What's new in v1.2.0
 
-1. Open the [repository](https://github.com/mdmominul-islam/invoice-studio).
-2. Select the **Code** tab.
-3. In the branch dropdown above the file list, select **main**.
-4. Confirm the README title says **LATEST / CURRENT VERSION: v1.1.0**.
-5. Open `package.json` and confirm its version is `1.1.0`.
-
-**Important:** GitHub keeps old releases and their source snapshots so previous versions can still be downloaded. Those old versions are not the current project. For the newest code, always use the `main` branch link above. The live website is deployed from `main`.
-
-## What's new in v1.1.0
-
-- Six selectable invoice templates: Classic Split, Minimal, Executive Band, Editorial, Side Rail, and Structured Grid.
-- Upload a business logo (PNG, JPG, WebP, or sanitized SVG; up to 2 MB).
-- Upload a payment QR code (PNG, JPG, WebP, or sanitized SVG; up to 2 MB).
-- Add a signature name and footer note.
-- Rich-text terms editor with bold, italic, underline, bullet list, numbered list, and text sizing.
-- Business logo and QR code appear in the live preview and printed/PDF invoices.
-- Local image storage for the current browser or desktop app.
-- Updated PWA cache and app metadata.
+- New split-screen workspace: invoice form on the left and a live A4 portrait preview on the right.
+- Redesigned numbered sections for templates, business details, billing, items and tax, payment details, and terms.
+- Six selectable templates retained from v1.1.0.
+- Custom accent colour and header/dark colour controls, with a reset option.
+- Invoice number generator.
+- Business contact person and optional GSTIN fields.
+- Client GSTIN and place-of-supply fields.
+- Tax type options: no tax, GST/VAT, CGST + SGST, and IGST.
+- Invoice status options: automatic, unpaid, partially paid, and paid.
+- Bank name, account holder, account number, IFSC/routing code, UPI ID, payment link, and payment instructions.
+- Existing business logo and payment QR image uploads retained.
+- Existing rich-text terms, signature, footer, live preview, currency selection, and A4 print-to-PDF retained.
+- Updated PWA metadata and offline cache version.
 
 ## Features
 
-- Responsive invoice editor for desktop, tablet, and mobile.
-- Six visual invoice templates with different layouts and typography.
-- Live A4 invoice preview.
-- Business and client contact details.
-- Invoice number, issue date, and due date.
-- Add and remove invoice line items.
-- Automatic subtotal, percentage discount, tax/VAT, amount paid, and balance due.
+- Responsive editor for desktop, tablet, and mobile.
+- Six invoice templates: Classic Split, Minimal, Executive Band, Editorial, Side Rail, Structured Grid.
+- Live A4 portrait invoice preview.
+- Business and client details, contact person, invoice dates and generated invoice number.
+- Optional GSTIN and place of supply fields.
+- Multiple line items with automatic subtotal.
+- Percentage discount and tax calculation.
+- Tax modes: No tax, GST/VAT, CGST + SGST, and IGST.
+- Amount paid, balance due, and invoice payment status.
 - Currency selection: BDT, USD, SAR, INR, AED, EUR, GBP, CAD, AUD, PKR, and JPY.
-- Payment method, payment instructions, and payment QR image.
-- Rich terms and notes formatting.
-- Signature name and footer note.
-- Browser print dialog with Save as PDF.
-- Installable PWA app shell with offline caching after the first successful visit.
+- Business logo and payment QR upload (PNG, JPG, WebP, or sanitized SVG; up to 2 MB).
+- Payment details: bank, account holder, account number, IFSC/routing code, UPI ID, payment link and instructions.
+- Rich-text terms and notes formatting.
+- Typed signature name and footer note.
+- Print dialog with A4 PDF output.
+- Installable PWA app shell with offline caching after first successful visit.
 - Windows x64 desktop installer built by GitHub Actions.
-- No login or server-side invoice storage.
+- No login or backend required.
 
 ## Use online
 
-Open the [live website](https://mdmominul-islam.github.io/invoice-studio/) in a modern browser. Enter business and client details, select a template, add line items and any logo/QR image, review the live preview, then select Download / Print PDF and choose Save as PDF in the print dialog.
+Open the [live website](https://mdmominul-islam.github.io/invoice-studio/). Enter business and client information, choose a template and colours, add line items and tax details, review the A4 preview, and choose **Download A4 PDF**. In the print dialog, select **Save as PDF**.
 
 ## Install as a web app
 
-- Microsoft Edge: open the website, then use Settings and more → Apps → Install this site as an app.
-- Google Chrome desktop: use the install icon in the address bar, or Save and share → Install page as app.
-- Android Chrome: open the website and choose Install app or Add to Home screen.
+- Microsoft Edge: Settings and more → Apps → Install this site as an app.
+- Google Chrome: install icon in the address bar, or Save and share → Install page as app.
+- Android Chrome: Install app or Add to Home screen.
 
-Open the site online once before relying on offline access.
+Open the website online once before relying on offline access.
 
-## Download the Windows installer
+## Windows installer
 
-Open the [latest GitHub Release](https://github.com/mdmominul-islam/invoice-studio/releases/latest) and download the Windows x64 EXE installer. Run it on Windows 10 or Windows 11 (64-bit). It creates Start Menu and desktop shortcuts.
+Open the [latest GitHub Release](https://github.com/mdmominul-islam/invoice-studio/releases/latest) and download the Windows x64 EXE. The installer supports Windows 10/11 64-bit and creates Start Menu and desktop shortcuts.
 
-## Build locally on Windows
+To build locally, install Node.js 22+, run `npm install`, `npm start`, then `npm run dist:win`. The installer is created in `dist`.
 
-1. Install Node.js 22 or newer.
-2. Open a terminal in the project folder.
-3. Run `npm install`, `npm start`, and `npm run dist:win`.
-4. The Windows installer is created in the `dist` directory.
+## Latest source and future updates
 
-## Deployment and future updates
+1. Open this repository and select the **Code** tab.
+2. Select branch **main**.
+3. Confirm `package.json` shows version `1.2.0`.
+4. The Pages workflow deploys the website on pushes to `main`.
+5. The Windows workflow builds a versioned installer and publishes it to the matching GitHub Release.
 
-- The `.github/workflows/pages.yml` workflow deploys the website to GitHub Pages whenever code is pushed to `main`.
-- The `.github/workflows/build-windows.yml` workflow builds a versioned Windows installer and publishes it as a GitHub Release.
-- To publish a new release, update the version in `package.json`, update `CHANGELOG.md`, and push the changes to `main`.
-- Check the [Actions tab](https://github.com/mdmominul-islam/invoice-studio/actions) to confirm website deployment and Windows build workflows have succeeded.
+Do not use old release tags or ZIP snapshots when you need the latest code. Always use the `main` branch.
 
 ## Privacy and limitations
 
-Business logo and payment QR images are saved in the current browser or desktop app's local storage. Invoice data and images are not uploaded to an Invoice Studio server. A different browser or device has its own local images. On a shared device, remove or change business images when switching businesses.
+Invoice data and business images are processed locally in the current browser or Windows app. Logo and QR images are saved in local browser storage on that device; they are not uploaded to an Invoice Studio server. Separate devices and browsers do not automatically sync data. There is no cloud invoice history, multi-user access, or automatic email sending.
 
-The current version does not provide cloud sync, multi-user access, automatic email delivery, or an invoice-history database. PDF output uses the browser or desktop print dialog. The signature feature displays a typed authorized name, not a drawn digital signature.
+Tax labels and calculations are configurable estimates for invoice preparation. GST/VAT rules vary by jurisdiction; confirm the applicable tax treatment before issuing an official tax invoice. This app is not tax or accounting advice.
 
 ## Version history
 
-See [CHANGELOG.md](./CHANGELOG.md) for a short summary of each version. See [GitHub Releases](https://github.com/mdmominul-islam/invoice-studio/releases) for downloadable historical builds.
+See [CHANGELOG.md](./CHANGELOG.md) for changes in each version and [GitHub Releases](https://github.com/mdmominul-islam/invoice-studio/releases) for older installers.
 
 ## License
 

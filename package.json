@@ -1,0 +1,49 @@
+{
+  "name": "invoice-studio",
+  "version": "1.0.0",
+  "description": "Professional invoice generator for web and Windows desktop.",
+  "main": "main.cjs",
+  "author": "Invoice Studio",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^34.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.invoicestudio.desktop",
+    "productName": "Invoice Studio",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "index.html",
+      "main.cjs",
+      "manifest.webmanifest",
+      "service-worker.js"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "Invoice-Studio-Setup-${version}-${arch}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Invoice Studio",
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}

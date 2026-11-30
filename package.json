@@ -1,6 +1,6 @@
 {
   "name": "invoice-studio",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Professional invoice generator for web and Windows desktop.",
   "main": "main.cjs",
   "author": "Invoice Studio",
@@ -23,7 +23,9 @@
       "index.html",
       "main.cjs",
       "manifest.webmanifest",
-      "service-worker.js"
+      "service-worker.js",
+      "icon.svg",
+      "icons/**/*"
     ],
     "win": {
       "target": [

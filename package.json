@@ -1,53 +1,22 @@
 {
   "name": "invoice-studio",
-  "version": "1.0.2",
-  "description": "Professional invoice generator for web and Windows desktop.",
+  "version": "1.1.0",
+  "description": "Professional invoice generator for web and Windows desktop with six templates and business branding.",
   "main": "main.cjs",
   "author": "Invoice Studio",
   "license": "MIT",
-  "scripts": {
-    "start": "electron .",
-    "dist:win": "electron-builder --win nsis --publish never"
-  },
-  "devDependencies": {
-    "electron": "^34.0.0",
-    "electron-builder": "^25.1.8"
-  },
+  "scripts": { "start": "electron .", "dist:win": "electron-builder --win nsis --publish never" },
+  "devDependencies": { "electron": "^34.0.0", "electron-builder": "^25.1.8" },
   "build": {
     "appId": "com.invoicestudio.desktop",
     "productName": "Invoice Studio",
-    "directories": {
-      "output": "dist"
-    },
-    "files": [
-      "index.html",
-      "main.cjs",
-      "manifest.webmanifest",
-      "service-worker.js",
-      "icon.svg",
-      "icons/**/*",
-      "icons/icon.ico"
-    ],
+    "directories": { "output": "dist" },
+    "files": ["index.html", "main.cjs", "manifest.webmanifest", "service-worker.js", "icon.svg", "icons/**/*"],
     "win": {
-      "target": [
-        {
-          "target": "nsis",
-          "arch": [
-            "x64"
-          ]
-        }
-      ],
+      "target": [{ "target": "nsis", "arch": ["x64"] }],
       "artifactName": "Invoice-Studio-Setup-${version}-${arch}.${ext}",
       "icon": "icons/icon.ico"
     },
-    "nsis": {
-      "oneClick": false,
-      "perMachine": false,
-      "allowToChangeInstallationDirectory": true,
-      "createDesktopShortcut": true,
-      "createStartMenuShortcut": true,
-      "shortcutName": "Invoice Studio",
-      "deleteAppDataOnUninstall": false
-    }
+    "nsis": { "oneClick": false, "perMachine": false, "allowToChangeInstallationDirectory": true, "createDesktopShortcut": true, "createStartMenuShortcut": true, "shortcutName": "Invoice Studio", "deleteAppDataOnUninstall": false }
   }
 }

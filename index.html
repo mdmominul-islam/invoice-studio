@@ -1,26 +1,253 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123b35"><meta name="description" content="Free professional invoice generator. Create, preview and print invoices online."><link rel="manifest" href="./manifest.webmanifest"><title>Invoice Studio — Free Invoice Generator</title>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123b35"><meta name="description" content="Create polished invoices online or on Windows with six templates, business branding, payment QR and rich terms.">
+<link rel="manifest" href="./manifest.webmanifest"><title>Invoice Studio — Professional Invoice Generator</title>
 <style>
-:root{--green:#123b35;--mint:#dcece5;--ink:#1c302b;--muted:#71817b;--line:#e2eae5}*{box-sizing:border-box}body{margin:0;background:#f3f7f4;color:var(--ink);font:14px/1.5 Inter,system-ui,Arial}.top{background:white;border-bottom:1px solid var(--line);padding:16px max(22px,calc((100% - 1440px)/2));display:flex;justify-content:space-between;align-items:center}.brand{font-size:20px;font-weight:800;letter-spacing:-.7px}.brand b{background:var(--green);color:white;padding:7px 9px;border-radius:9px;margin-right:8px}.top small{color:var(--muted)}.top small .version{display:inline-block;background:var(--mint);color:var(--green);padding:4px 8px;border-radius:999px;font-weight:800;letter-spacing:.35px;margin-right:7px}main{max-width:1440px;margin:auto;padding:36px 22px}.hero{display:flex;justify-content:space-between;align-items:end;margin-bottom:25px;gap:20px}.hero h1{font-size:clamp(28px,4vw,42px);letter-spacing:-1.5px;margin:0}.hero p{color:var(--muted);margin:8px 0 0}.workspace{display:grid;grid-template-columns:minmax(340px,.9fr) minmax(420px,1.1fr);gap:22px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:15px;padding:24px;box-shadow:0 8px 28px #183e3010}.panel h2{margin:0 0 20px;font-size:19px}.group{border-top:1px solid var(--line);padding:17px 0}.group h3{margin:0 0 13px;font-size:13px;color:#397263;text-transform:uppercase;letter-spacing:.8px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}.field{margin-bottom:11px}.logo-upload{display:flex;align-items:center;gap:14px;margin:12px 0 15px;padding:13px;border:1px dashed #bfd4c9;border-radius:10px;background:#f8fbf9}.logo-picker{flex:1;min-width:0;margin:0}.logo-picker input{font-size:12px;padding:8px}.logo-picker small{display:block;color:var(--muted);font-size:11px;margin:5px 0 8px}.logo-thumb{width:76px;height:76px;object-fit:contain;border:1px solid var(--line);border-radius:9px;background:#fff;padding:5px}.logo-thumb[hidden],.invoice-logo[hidden]{display:none}.remove-logo{padding:7px 10px;font-size:11px}.remove-logo:disabled{opacity:.45;cursor:not-allowed}.field label{display:block;font-size:11px;font-weight:700;color:#64746d;margin-bottom:5px}.field input,.field textarea,.field select{width:100%;border:1px solid var(--line);border-radius:7px;padding:10px;font:inherit;font-size:13px;background:#fff;color:var(--ink)}textarea{resize:vertical}.items{display:grid;grid-template-columns:minmax(0,1fr) 65px 90px 28px;gap:7px;margin-bottom:8px}.items input{min-width:0;width:100%;border:1px solid var(--line);border-radius:6px;padding:8px;font:inherit;font-size:12px}.btn{border:0;border-radius:8px;padding:11px 15px;font-weight:700;cursor:pointer}.primary{background:var(--green);color:white;width:100%}.secondary{background:var(--mint);color:var(--green)}.actions{display:flex;gap:9px}.actions button{flex:1}.preview{position:sticky;top:16px}.paper{background:#fff;padding:38px;min-height:700px;box-shadow:0 8px 30px #183e3012;border-radius:3px;color:#263b34}.paperhead{display:flex;justify-content:space-between;border-bottom:2px solid var(--green);padding-bottom:22px;gap:20px}.business-brand{display:flex;align-items:flex-start;gap:14px;min-width:0}.invoice-logo{width:88px;height:88px;object-fit:contain;border-radius:7px;flex:none}.business-brand>div{min-width:0}.paper h2{font-size:30px;color:var(--green);margin:0}.business-brand strong{display:block;overflow-wrap:anywhere}.muted{color:var(--muted);font-size:12px;white-space:pre-line}.parties{display:grid;grid-template-columns:1fr 1fr;gap:25px;margin:28px 0}.tag{font-size:10px;font-weight:800;color:#39816e;letter-spacing:1px}.paper table{width:100%;border-collapse:collapse;margin:20px 0}.paper th{background:var(--green);color:white;text-align:left;padding:10px;font-size:11px}.paper td{border-bottom:1px solid var(--line);padding:10px 7px;font-size:12px}.num{text-align:right}.totals{width:min(270px,100%);margin-left:auto}.totals div{display:flex;justify-content:space-between;padding:6px;border-bottom:1px solid var(--line)}.totals .grand{font-size:17px;font-weight:800;color:var(--green);border-top:2px solid var(--green)}.notes{margin-top:35px;border-top:1px solid var(--line);padding-top:15px;font-size:12px;white-space:pre-line}.footer{text-align:center;color:var(--muted);font-size:11px;margin-top:35px}.hint{color:var(--muted);font-size:11px;margin:12px 0 0}
-@media(max-width:950px){.workspace{grid-template-columns:1fr}.preview{position:static}.hero{display:block}}@media(max-width:520px){main{padding:20px 12px}.panel{padding:16px}.grid{grid-template-columns:1fr}.paper{padding:20px}.paper h2{font-size:24px}.invoice-logo{width:64px;height:64px}.business-brand{gap:9px}.items{grid-template-columns:minmax(0,1fr) 48px 65px 24px}.top small{display:none}}
-@media print{body{background:white}.top,.hero,.builder,.previewhead,.hint{display:none!important}main{padding:0;max-width:none}.workspace{display:block}.panel{border:0;box-shadow:none;padding:0}.preview{position:static}.paper{box-shadow:none;border-radius:0;padding:12mm;min-height:285mm}.footer{margin-top:30px}@page{size:A4;margin:0}}
-</style></head><body><header class="top"><div class="brand"><b>IS</b>invoice<span style="color:#729087">studio</span></div><small><span class="version">v1.0.2 · LOGO UPDATE</span>FREE · PRIVATE · NO SIGN-UP</small></header>
-<main><section class="hero"><div><h1>Create a professional invoice.</h1><p>Fill in your details, preview instantly and save a polished A4 invoice as PDF.</p></div><button class="btn secondary" id="install" hidden>Install app</button></section>
-<div class="workspace"><section class="panel builder"><h2>Invoice details</h2>
-<div class="group"><h3>Business details</h3><div class="grid"><div class="field"><label>Business name *</label><input id="business" placeholder="Your business"></div><div class="field"><label>Invoice number</label><input id="number" value="INV-001"></div><div class="field"><label>Email</label><input id="email" type="email" placeholder="you@example.com"></div><div class="field"><label>Phone</label><input id="phone" placeholder="+880..."></div></div><div class="logo-upload"><img id="logoThumb" class="logo-thumb" alt="Selected business logo" hidden><div class="field logo-picker"><label for="logoFile">Your business logo (optional)</label><input id="logoFile" type="file" accept="image/png,image/jpeg,image/webp"><small id="logoName">No logo selected. PNG, JPG or WebP · maximum 1.5 MB.</small><button class="btn secondary remove-logo" id="removeLogo" type="button" disabled>Remove logo</button></div></div><div class="field"><label>Business address</label><textarea id="address" rows="2"></textarea></div><div class="grid"><div class="field"><label>Invoice date</label><input id="date" type="date"></div><div class="field"><label>Due date</label><input id="due" type="date"></div></div></div>
-<div class="group"><h3>Bill to</h3><div class="field"><label>Client / company name *</label><input id="client" placeholder="Client name"></div><div class="field"><label>Client email</label><input id="clientEmail" type="email"></div><div class="field"><label>Client address</label><textarea id="clientAddress" rows="2"></textarea></div></div>
-<div class="group"><h3>Items & totals</h3><div id="items"></div><button class="btn secondary" id="add">+ Add item</button><div class="grid" style="margin-top:14px"><div class="field"><label>Discount (%)</label><input id="discount" type="number" min="0" max="100" value="0"></div><div class="field"><label>Tax / VAT (%)</label><input id="tax" type="number" min="0" value="0"></div><div class="field"><label>Currency</label><select id="currency"><option>BDT</option><option>USD</option><option>SAR</option><option>EUR</option><option>GBP</option><option>INR</option><option>AED</option><option>CAD</option></select></div><div class="field"><label>Amount paid</label><input id="paid" type="number" min="0" value="0"></div></div></div>
-<div class="group"><h3>Payment & notes</h3><div class="field"><label>Bank / payment details</label><textarea id="payment" rows="2" placeholder="Bank name, account number, payment ID..."></textarea></div><div class="field"><label>Terms & notes</label><textarea id="terms" rows="3" placeholder="Payment due within 7 days."></textarea></div><div class="field"><label>Footer note</label><input id="footerNote" value="Thank you for your business."></div></div>
-<div class="actions"><button class="btn primary" id="download">Download / Print PDF</button><button class="btn secondary" id="clear">Reset</button></div><p class="hint">Your logo is saved only in this browser on this device. Nothing is uploaded to an Invoice Studio server.</p></section>
-<section class="panel preview"><div class="previewhead"><h2>Live invoice preview</h2></div><article class="paper" id="paper"><div class="paperhead"><div class="business-brand"><img id="pLogo" class="invoice-logo" alt="Business logo" hidden><div><div class="tag">FROM</div><strong id="pBusiness">Your business</strong><div class="muted" id="pContact"></div><div class="muted" id="pAddress"></div></div></div><div class="num"><h2>INVOICE</h2><div class="muted">Invoice no. <b id="pNumber">INV-001</b></div><div class="muted">Date <b id="pDate">—</b></div><div class="muted">Due <b id="pDue">—</b></div></div></div>
-<div class="parties"><div><div class="tag">BILL TO</div><strong id="pClient">Client name</strong><div class="muted" id="pClientContact"></div><div class="muted" id="pClientAddress"></div></div><div><div class="tag">PAYMENT TERMS</div><div class="muted" id="pPayment"></div></div></div>
+:root{--green:#123b35;--mint:#e9f3ed;--ink:#1c302b;--muted:#71817b;--line:#dfe8e1;--gold:#bd963e;--bg:#f3f7f4}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+.top{background:#fff;border-bottom:1px solid var(--line);padding:15px max(22px,calc((100% - 1500px)/2));display:flex;justify-content:space-between;align-items:center;gap:14px}
+.brand{font-size:21px;font-weight:850;letter-spacing:-.8px}.brand b{background:var(--green);color:#fff;padding:7px 10px;border-radius:9px;margin-right:8px}
+.top small{color:var(--muted)}.version{display:inline-block;background:var(--mint);color:var(--green);padding:4px 8px;border-radius:99px;font-weight:800;margin-right:7px}
+main{max-width:1500px;margin:auto;padding:30px 22px}.hero{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}.hero h1{font-size:clamp(27px,4vw,40px);letter-spacing:-1.5px;margin:0}.hero p{color:var(--muted);margin:7px 0 0}
+.workspace{display:grid;grid-template-columns:minmax(370px,.92fr) minmax(440px,1.08fr);gap:22px;align-items:start}.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 8px 28px #183e300c}.panel-title{font-size:20px;margin:0 0 5px}.sub{color:var(--muted);font-size:12px;margin:0 0 17px}
+.group{border-top:1px solid var(--line);padding:19px 0}.group:first-of-type{border-top:0;padding-top:4px}.group-head{display:flex;align-items:center;gap:10px;margin:0 0 14px}.step{width:30px;height:30px;border-radius:10px;background:#eef7df;color:#477800;display:grid;place-items:center;font-weight:850;font-size:12px;flex:none}.group h3{font-size:16px;margin:0}.group-head p{font-size:11px;color:var(--muted);margin:2px 0 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}.field{min-width:0;margin-bottom:11px}.field label{display:block;font-size:12px;font-weight:750;color:#43544b;margin-bottom:6px}
+.field input,.field textarea,.field select{width:100%;border:1px solid #d8e3da;border-radius:9px;padding:11px 12px;font:inherit;font-size:13px;background:#fff;color:var(--ink);outline:none;min-width:0}
+.field input:focus,.field textarea:focus,.field select:focus,.rich:focus{border-color:#659d7e;box-shadow:0 0 0 3px #dff0e5}.field textarea{resize:vertical}.hint{font-size:11px;color:var(--muted);margin:6px 0 0}
+.upload-box{display:flex;align-items:center;gap:12px;border:1px dashed #bfd4c8;background:#f8fbf9;border-radius:11px;padding:12px;margin:8px 0 13px}
+.upload-preview{width:68px;height:68px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:8px;padding:4px;flex:none}.upload-preview[hidden]{display:none}
+.upload-main{flex:1;min-width:0}.upload-main label{font-size:12px;font-weight:750;display:block;margin-bottom:5px}.upload-main input{font-size:12px;width:100%}.upload-main small{display:block;font-size:10px;color:var(--muted);margin-top:5px}
+.btn{border:0;border-radius:9px;padding:10px 14px;font-weight:750;cursor:pointer;transition:transform .12s,filter .12s}.btn:hover{filter:brightness(.97);transform:translateY(-1px)}.primary{background:var(--green);color:#fff}.secondary{background:var(--mint);color:var(--green)}.small-btn{padding:7px 9px;font-size:11px}.remove{background:#fbeeee;color:#9c3a3a}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.items{display:grid;grid-template-columns:minmax(0,1fr) 60px 85px 28px;gap:6px;margin-bottom:8px}.items input{min-width:0;width:100%;border:1px solid var(--line);border-radius:7px;padding:9px 7px;font:inherit;font-size:12px}
+.toolbar{display:flex;gap:6px;align-items:center;flex-wrap:wrap;background:#f3f7f2;border:1px solid var(--line);padding:8px;border-radius:10px 10px 0 0}.tool{border:1px solid #d9e3da;background:#fff;border-radius:7px;min-width:34px;height:34px;font-weight:800;color:#28382f;cursor:pointer}.tool:hover{background:var(--mint)}.toolbar select{height:34px;border:1px solid #d9e3da;border-radius:7px;padding:0 8px;background:#fff}
+.rich{border:1px solid var(--line);border-top:0;border-radius:0 0 10px 10px;min-height:120px;padding:13px;outline:none;font-size:13px;line-height:1.65}.rich:empty:before{content:attr(data-placeholder);color:#9aa79e;pointer-events:none}.rich ul,.rich ol{padding-left:23px}
+.template-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.template-card{border:1px solid var(--line);border-radius:12px;padding:10px;text-align:left;background:#fff;cursor:pointer;min-width:0;transition:.15s}.template-card:hover{border-color:#91b6a0;transform:translateY(-1px)}.template-card[aria-pressed=true]{border:2px solid #5d8b00;padding:9px;background:#f8fbf1;box-shadow:0 0 0 2px #e9f2d7}
+.swatch{height:35px;border-radius:7px;border:1px solid #dce3dd;margin-bottom:9px;overflow:hidden;display:flex;background:#fff}.swatch span{display:block;height:100%}.swatch.classic span:first-child{width:36%;background:#193b60}.swatch.classic span:last-child{flex:1;background:#dce5f0}
+.swatch.minimal span:first-child{width:36%;background:#fff;border-right:1px solid #ddd}.swatch.minimal span:last-child{flex:1;background:#ddd}
+.swatch.executive span:first-child{width:36%;background:#17283e}.swatch.executive span:last-child{flex:1;background:#bd963e}
+.swatch.editorial span:first-child{width:36%;background:#fff}.swatch.editorial span:last-child{flex:1;background:#9c8066}
+.swatch.rail span:first-child{width:15%;background:#365fa9}.swatch.rail span:last-child{flex:1;background:#fff}
+.swatch.structured{display:block;background:repeating-linear-gradient(to bottom,#fff 0 8px,#dfe3e9 8px 10px)}
+.template-card strong{display:block;font-size:12px}.template-card small{display:block;color:var(--muted);font-size:10px;margin-top:3px}
+.actions{display:flex;gap:9px;margin-top:15px}.actions .btn{flex:1}.privacy{font-size:11px;color:var(--muted);margin:12px 0 0}
+.preview{position:sticky;top:14px}.preview-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.preview-head h2{font-size:18px;margin:0}.live{font-size:10px;color:#36764e;background:#edf7ef;padding:5px 8px;border-radius:99px;font-weight:800}
+.paper{--accent:#193b60;background:#fff;padding:38px;min-height:760px;box-shadow:0 8px 30px #183e3014;border:1px solid #e8ece8;color:#26372f;overflow:hidden}
+.paper-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;padding-bottom:22px;border-bottom:2px solid var(--accent)}
+.paper-brand{display:flex;align-items:flex-start;gap:13px;min-width:0}.paper-logo{width:82px;height:82px;object-fit:contain;border-radius:7px;flex:none}.paper-logo[hidden],.paper-qr[hidden]{display:none}
+.paper h2{font-size:31px;letter-spacing:-1px;color:var(--accent);margin:0}.paper strong{overflow-wrap:anywhere}.paper .muted{color:#7b8981;font-size:11px;white-space:pre-line;overflow-wrap:anywhere}.paper .tag{font-size:9px;font-weight:850;color:var(--accent);letter-spacing:1.1px;margin-bottom:5px}
+.invoice-meta{text-align:right;min-width:135px}.invoice-meta .muted{margin-top:4px}
+.parties{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:27px 0}.party{min-width:0}.party strong{display:block;font-size:13px;margin:3px 0}
+.paper table{width:100%;border-collapse:collapse;margin:18px 0 22px}.paper th{background:var(--accent);color:#fff;text-align:left;padding:10px 8px;font-size:10px;letter-spacing:.2px}.paper td{border-bottom:1px solid #e6ebe7;padding:10px 8px;font-size:11px}.num{text-align:right}
+.totals{width:min(280px,100%);margin-left:auto}.totals div{display:flex;justify-content:space-between;gap:12px;padding:6px 7px;border-bottom:1px solid #e6ebe7;font-size:11px}.totals .grand{font-size:15px;font-weight:850;color:var(--accent);border-top:2px solid var(--accent);border-bottom:0;margin-top:4px}
+.payment-block{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:27px;padding-top:14px;border-top:1px solid #e4e9e5}.payment-copy{font-size:11px;white-space:pre-line;min-width:0}.paper-qr{width:94px;height:94px;object-fit:contain;border:1px solid #e2e7e3;padding:4px;border-radius:6px;flex:none}
+.terms-block{margin-top:20px;padding-top:14px;border-top:1px solid #e4e9e5;font-size:11px;line-height:1.55}.terms-block .tag{margin-bottom:7px}.terms-content ul,.terms-content ol{padding-left:20px;margin:5px 0}
+.signature{margin-top:25px;display:flex;justify-content:flex-end}.signature-inner{min-width:175px;text-align:center;border-top:1px solid #8b9890;padding-top:7px;font-size:11px}.signature-inner strong{display:block;font-size:12px}.paper-footer{text-align:center;color:#7b8981;font-size:10px;margin-top:26px}
+.paper.tpl-classic{--accent:#193b60}.paper.tpl-classic .paper-head{border-bottom:3px solid var(--accent)}
+.paper.tpl-minimal{--accent:#303b38}.paper.tpl-minimal .paper-head{border-bottom:1px solid #cfd5d0;padding-bottom:28px}.paper.tpl-minimal h2{font-weight:500;letter-spacing:1px}.paper.tpl-minimal th{background:#f0f1ef;color:#26372f}
+.paper.tpl-executive{--accent:#17283e}.paper.tpl-executive .paper-head{background:var(--accent);color:#fff;padding:22px;margin:-38px -38px 0;border:0;border-bottom:7px solid #bd963e}.paper.tpl-executive .paper-head h2,.paper.tpl-executive .paper-head .tag{color:#fff}.paper.tpl-executive .paper-head .muted{color:#d7e0e8}
+.paper.tpl-editorial{--accent:#9c8066}.paper.tpl-editorial .paper-head{border-bottom:1px solid var(--accent);padding-bottom:28px}.paper.tpl-editorial h2{font-family:Georgia,serif;font-weight:500;font-size:35px}.paper.tpl-editorial th{background:#9c8066}
+.paper.tpl-rail{--accent:#365fa9;border-left:9px solid var(--accent);padding-left:30px}.paper.tpl-rail .paper-head{border-bottom:2px solid var(--accent)}
+.paper.tpl-structured{--accent:#344b43}.paper.tpl-structured .parties{gap:10px}.paper.tpl-structured .party{border:1px solid #dce4de;border-radius:7px;padding:12px}.paper.tpl-structured th{background:#eef2ef;color:#344b43;border:1px solid #dce4de}.paper.tpl-structured td{border:1px solid #e1e7e2}
+@media(max-width:980px){.workspace{grid-template-columns:1fr}.preview{position:static}.paper{min-height:0}}
+@media(max-width:560px){main{padding:18px 11px}.panel{padding:15px}.grid{grid-template-columns:1fr}.paper{padding:19px}.paper.tpl-executive .paper-head{margin:-19px -19px 0;padding:17px}.paper h2{font-size:24px}.paper-logo{width:58px;height:58px}.paper-brand{gap:8px}.parties{gap:12px}.paper th,.paper td{padding:7px 5px;font-size:9px}.template-grid{gap:7px}.template-card{padding:7px}.template-card[aria-pressed=true]{padding:6px}.items{grid-template-columns:minmax(0,1fr) 46px 66px 25px}.upload-preview{width:55px;height:55px}.invoice-meta{min-width:105px}}
+@media print{body{background:#fff}.top,.hero,.builder,.preview-head,.privacy{display:none!important}main{padding:0;max-width:none}.workspace{display:block}.preview{position:static}.panel{padding:0;border:0;box-shadow:none}.paper{box-shadow:none;border:0;border-radius:0;padding:13mm;min-height:285mm;overflow:visible}.paper.tpl-executive .paper-head{margin:-13mm -13mm 0;padding:13mm 13mm 9mm}.paper-head,.paper th,.paper.tpl-executive .paper-head{-webkit-print-color-adjust:exact;print-color-adjust:exact}.paper-footer{margin-top:24px}@page{size:A4;margin:0}}
+</style></head>
+<body>
+<header class="top"><div class="brand"><b>IS</b>invoice<span style="color:#729087">studio</span></div><small><span class="version">v1.1.0 · CUSTOM INVOICES</span>ONLINE · WINDOWS · PRIVATE</small></header>
+<main><section class="hero"><div><h1>Create a professional invoice.</h1><p>Choose a design, add your branding and preview your invoice instantly.</p></div><button class="btn secondary" id="install" hidden>Install app</button></section>
+<div class="workspace">
+<section class="panel builder">
+<h2 class="panel-title">Your invoice details</h2><p class="sub">Fill in the details and preview your invoice live.</p>
+<div class="group"><div class="group-head"><span class="step">01</span><div><h3>Invoice template</h3><p>Choose one of six professional layouts.</p></div></div>
+<div class="template-grid" id="templates">
+<button class="template-card" type="button" data-template="classic" aria-pressed="true"><div class="swatch classic"><span></span><span></span></div><strong>01 · Classic Split</strong><small>Traditional header with balanced columns</small></button>
+<button class="template-card" type="button" data-template="minimal" aria-pressed="false"><div class="swatch minimal"><span></span><span></span></div><strong>02 · Minimal</strong><small>Open space and fine rules</small></button>
+<button class="template-card" type="button" data-template="executive" aria-pressed="false"><div class="swatch executive"><span></span><span></span></div><strong>03 · Executive Band</strong><small>Strong full-width top band</small></button>
+<button class="template-card" type="button" data-template="editorial" aria-pressed="false"><div class="swatch editorial"><span></span><span></span></div><strong>04 · Editorial</strong><small>Elegant serif title and thin rules</small></button>
+<button class="template-card" type="button" data-template="rail" aria-pressed="false"><div class="swatch rail"><span></span><span></span></div><strong>05 · Side Rail</strong><small>Distinctive vertical accent rail</small></button>
+<button class="template-card" type="button" data-template="structured" aria-pressed="false"><div class="swatch structured"></div><strong>06 · Structured Grid</strong><small>Boxed information and compact totals</small></button>
+</div></div>
+<div class="group"><div class="group-head"><span class="step">02</span><div><h3>Your business details</h3><p>Show your business identity on the invoice.</p></div></div>
+<div class="grid"><div class="field"><label for="business">Business name *</label><input id="business" placeholder="Your business"></div><div class="field"><label for="number">Invoice number</label><input id="number" value="INV-001"></div><div class="field"><label for="email">Email</label><input id="email" type="email" placeholder="you@example.com"></div><div class="field"><label for="phone">Phone</label><input id="phone" placeholder="+880..."></div></div>
+<div class="field"><label for="address">Business address</label><textarea id="address" rows="2" placeholder="Street, city, country"></textarea></div>
+<div class="upload-box"><img id="logoThumb" class="upload-preview" alt="Business logo preview" hidden><div class="upload-main"><label for="logoFile">Upload business logo</label><input id="logoFile" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml"><small id="logoName">Your logo appears in the invoice and PDF. PNG, JPG, WebP or SVG · max 2 MB.</small><button class="btn secondary small-btn" id="removeLogo" type="button" disabled>Remove logo</button></div></div>
+<div class="grid"><div class="field"><label for="date">Invoice date</label><input id="date" type="date"></div><div class="field"><label for="due">Due date</label><input id="due" type="date"></div></div>
+<div class="field"><label for="currency">Currency</label><select id="currency"><option value="BDT">BDT ৳ — Bangladeshi Taka</option><option value="USD">USD $ — US Dollar</option><option value="SAR">SAR ﷼ — Saudi Riyal</option><option value="INR">INR ₹ — Indian Rupee</option><option value="AED">AED د.إ — UAE Dirham</option><option value="EUR">EUR € — Euro</option><option value="GBP">GBP £ — British Pound</option><option value="CAD">CAD $ — Canadian Dollar</option><option value="AUD">AUD $ — Australian Dollar</option><option value="PKR">PKR ₨ — Pakistani Rupee</option><option value="JPY">JPY ¥ — Japanese Yen</option></select></div>
+</div>
+<div class="group"><div class="group-head"><span class="step">03</span><div><h3>Client details</h3><p>Who will receive this invoice?</p></div></div>
+<div class="field"><label for="client">Client / company name *</label><input id="client" placeholder="Client name"></div><div class="grid"><div class="field"><label for="clientEmail">Client email</label><input id="clientEmail" type="email" placeholder="client@example.com"></div><div class="field"><label for="clientPhone">Client phone</label><input id="clientPhone" placeholder="Phone number"></div></div><div class="field"><label for="clientAddress">Client address</label><textarea id="clientAddress" rows="2" placeholder="Client billing address"></textarea></div>
+</div>
+<div class="group"><div class="group-head"><span class="step">04</span><div><h3>Items & totals</h3><p>Add products or services and calculate totals automatically.</p></div></div>
+<div id="items"></div><button class="btn secondary small-btn" id="add" type="button">+ Add item</button>
+<div class="grid" style="margin-top:14px"><div class="field"><label for="discount">Discount (%)</label><input id="discount" type="number" min="0" max="100" value="0"></div><div class="field"><label for="tax">Tax / VAT (%)</label><input id="tax" type="number" min="0" value="0"></div><div class="field"><label for="paid">Amount paid</label><input id="paid" type="number" min="0" value="0"></div><div class="field"><label for="payment">Payment method</label><input id="payment" placeholder="Bank transfer / Cash / Mobile banking"></div></div>
+<div class="field"><label for="paymentDetails">Payment details</label><textarea id="paymentDetails" rows="2" placeholder="Bank name, account name, account number or payment instructions"></textarea></div>
+<div class="upload-box"><img id="qrThumb" class="upload-preview" alt="Payment QR preview" hidden><div class="upload-main"><label for="qrFile">Upload payment QR code</label><input id="qrFile" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml"><small id="qrName">Use your own verified QR image. It stays on this device · max 2 MB.</small><button class="btn secondary small-btn" id="removeQr" type="button" disabled>Remove QR code</button></div></div>
+</div>
+<div class="group"><div class="group-head"><span class="step">05</span><div><h3>Terms & notes</h3><p>Format your terms with bold, italics, underline and lists.</p></div></div>
+<div class="toolbar" role="toolbar" aria-label="Terms formatting"><button class="tool" type="button" data-cmd="bold" aria-label="Bold"><b>B</b></button><button class="tool" type="button" data-cmd="italic" aria-label="Italic"><i>I</i></button><button class="tool" type="button" data-cmd="underline" aria-label="Underline"><u>U</u></button><button class="tool" type="button" data-cmd="insertUnorderedList" aria-label="Bullet list">• List</button><button class="tool" type="button" data-cmd="insertOrderedList" aria-label="Numbered list">1. List</button><select id="fontSize" aria-label="Text size"><option value="3">Normal size</option><option value="2">Small</option><option value="4">Large</option><option value="5">Extra large</option></select></div>
+<div id="terms" class="rich" contenteditable="true" role="textbox" aria-multiline="true" data-placeholder="Add payment terms, due dates, delivery notes or other conditions..."></div>
+<div class="grid" style="margin-top:14px"><div class="field"><label for="signature">Signature name</label><input id="signature" placeholder="Your name"></div><div class="field"><label for="footerNote">Footer note</label><input id="footerNote" value="Thank you for your business."></div></div>
+</div>
+<div class="actions"><button class="btn primary" id="download" type="button">Download / Print PDF</button><button class="btn secondary" id="clear" type="button">Reset</button></div>
+<p class="privacy">Your logo and QR code are stored only in this browser on this device. Invoice Studio does not upload your business images to a server.</p>
+</section>
+<section class="panel preview"><div class="preview-head"><h2>Live invoice preview</h2><span class="live">● LIVE PREVIEW</span></div>
+<article class="paper tpl-classic" id="paper">
+<div class="paper-head"><div class="paper-brand"><img id="pLogo" class="paper-logo" alt="Business logo" hidden><div><div class="tag">FROM</div><strong id="pBusiness">Your business</strong><div class="muted" id="pContact"></div><div class="muted" id="pAddress"></div></div></div><div class="invoice-meta"><h2>INVOICE</h2><div class="muted">Invoice no. <b id="pNumber">INV-001</b></div><div class="muted">Date <b id="pDate">—</b></div><div class="muted">Due <b id="pDue">—</b></div></div></div>
+<div class="parties"><div class="party"><div class="tag">BILL TO</div><strong id="pClient">Client name</strong><div class="muted" id="pClientContact"></div><div class="muted" id="pClientAddress"></div></div><div class="party"><div class="tag">PAYMENT METHOD</div><strong id="pPaymentMethod">—</strong><div class="muted" id="pPaymentDetails"></div></div></div>
 <table><thead><tr><th>#</th><th>Description</th><th class="num">Rate</th><th class="num">Qty</th><th class="num">Amount</th></tr></thead><tbody id="pItems"></tbody></table>
-<div class="totals"><div><span>Subtotal</span><b id="pSubtotal">0</b></div><div><span>Discount</span><b id="pDiscount">0</b></div><div><span>Tax</span><b id="pTax">0</b></div><div class="grand"><span>Total</span><b id="pTotal">0</b></div><div><span>Paid</span><b id="pPaid">0</b></div><div><span>Balance due</span><b id="pBalance">0</b></div></div>
-<div class="notes"><div class="tag">TERMS & NOTES</div><div id="pTerms">Add your terms and notes here.</div></div><div class="footer" id="pFooter">Thank you for your business.</div></article></section></div></main>
+<div class="totals"><div><span>Subtotal</span><b id="pSubtotal">0</b></div><div><span>Discount</span><b id="pDiscount">0</b></div><div><span>Tax / VAT</span><b id="pTax">0</b></div><div class="grand"><span>Total</span><b id="pTotal">0</b></div><div><span>Paid</span><b id="pPaid">0</b></div><div><span>Balance due</span><b id="pBalance">0</b></div></div>
+<div class="payment-block"><div class="payment-copy"><div class="tag">PAYMENT INFORMATION</div><div id="pPaymentInfo">Payment details will appear here.</div></div><img id="pQr" class="paper-qr" alt="Payment QR code" hidden></div>
+<div class="terms-block"><div class="tag">TERMS & NOTES</div><div class="terms-content" id="pTerms">Add your terms and notes here.</div></div>
+<div class="signature"><div class="signature-inner"><strong id="pSignature"></strong><span>Authorized signature</span></div></div>
+<div class="paper-footer" id="pFooter">Thank you for your business.</div>
+</article></section>
+</div></main>
 <script>
-(()=>{'use strict';const $=id=>document.getElementById(id);let lines=[{desc:'',qty:1,rate:0}];const today=new Date();const iso=d=>{const x=new Date(d.getTime()-d.getTimezoneOffset()*60000);return x.toISOString().slice(0,10)};$('date').value=iso(today);let due=new Date(today);due.setDate(due.getDate()+7);$('due').value=iso(due);
-const safe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const val=id=>$(id).value.trim();const n=v=>Math.max(0,Number(v)||0);const money=v=>{try{return new Intl.NumberFormat('en',{style:'currency',currency:val('currency'),minimumFractionDigits:2}).format(v)}catch{return val('currency')+' '+v.toFixed(2)}};const date=v=>v?new Date(v+'T00:00:00').toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'}):'—';let businessLogo='';try{businessLogo=localStorage.getItem('invoiceStudioBusinessLogoV1')||''}catch{}function setBusinessLogo(data){businessLogo=data||'';const p=$('pLogo'),t=$('logoThumb');if(businessLogo){p.src=businessLogo;p.hidden=false;t.src=businessLogo;t.hidden=false;$('logoName').textContent='Logo ready — it will appear on your invoice and PDF.';$('removeLogo').disabled=false}else{p.removeAttribute('src');p.hidden=true;t.removeAttribute('src');t.hidden=true;$('logoName').textContent='No logo selected. PNG, JPG or WebP · maximum 1.5 MB.';$('removeLogo').disabled=true}}
-function drawLines(){$('items').innerHTML=lines.map((x,i)=>'<div class="items" data-i="'+i+'"><input class="desc" aria-label="Description" placeholder="Product or service" value="'+safe(x.desc)+'"><input class="qty" aria-label="Quantity" type="number" min="0" step=".01" value="'+safe(x.qty)+'"><input class="rate" aria-label="Rate" type="number" min="0" step=".01" value="'+safe(x.rate)+'"><button class="btn secondary remove" type="button" aria-label="Remove">×</button></div>').join('');}
-function update(){let subtotal=lines.reduce((s,x)=>s+n(x.qty)*n(x.rate),0),discount=subtotal*Math.min(100,n(val('discount')))/100,base=subtotal-discount,tax=base*n(val('tax'))/100,total=base+tax,paid=n(val('paid'));const text=(id,v)=>$(id).textContent=v||'';text('pBusiness',val('business')||'Your business');text('pContact',[val('email'),val('phone')].filter(Boolean).join(' · '));text('pAddress',val('address'));text('pNumber',val('number')||'INV-001');text('pDate',date(val('date')));text('pDue',date(val('due')));text('pClient',val('client')||'Client name');text('pClientContact',val('clientEmail'));text('pClientAddress',val('clientAddress'));text('pPayment',val('payment'));$('pItems').innerHTML=(lines.filter(x=>x.desc||n(x.rate)).length?lines.filter(x=>x.desc||n(x.rate)):[{desc:'Your item description',qty:1,rate:0}]).map((x,i)=>'<tr><td>'+(i+1)+'</td><td>'+safe(x.desc||'Item')+'</td><td class="num">'+money(n(x.rate))+'</td><td class="num">'+n(x.qty)+'</td><td class="num">'+money(n(x.qty)*n(x.rate))+'</td></tr>').join('');text('pSubtotal',money(subtotal));text('pDiscount','− '+money(discount));text('pTax',money(tax));text('pTotal',money(total));text('pPaid',money(paid));text('pBalance',money(Math.max(0,total-paid)));text('pTerms',val('terms')||'Add your terms and notes here.');text('pFooter',val('footerNote')||'Thank you for your business.');}
-$('logoFile').addEventListener('change',e=>{const file=e.target.files&&e.target.files[0];if(!file)return;if(!['image/png','image/jpeg','image/webp'].includes(file.type)){alert('Please choose a PNG, JPG or WebP image.');e.target.value='';return}if(file.size>1.5*1024*1024){alert('Please choose a logo smaller than 1.5 MB.');e.target.value='';return}const reader=new FileReader();reader.onload=()=>{const data=String(reader.result||'');setBusinessLogo(data);try{localStorage.setItem('invoiceStudioBusinessLogoV1',data)}catch{alert('Logo preview is ready, but this browser could not save it for next time.')}update()};reader.onerror=()=>alert('Could not read this image. Please try another logo.');reader.readAsDataURL(file)});$('removeLogo').onclick=()=>{setBusinessLogo('');$('logoFile').value='';try{localStorage.removeItem('invoiceStudioBusinessLogoV1')}catch{}update()};$('add').onclick=()=>{lines.push({desc:'',qty:1,rate:0});drawLines();update()};$('items').addEventListener('input',e=>{let row=e.target.closest('[data-i]');if(!row)return;let x=lines[+row.dataset.i];if(e.target.classList.contains('desc'))x.desc=e.target.value;if(e.target.classList.contains('qty'))x.qty=e.target.value;if(e.target.classList.contains('rate'))x.rate=e.target.value;update()});$('items').addEventListener('click',e=>{let row=e.target.closest('[data-i]');if(!row||!e.target.classList.contains('remove'))return;lines.splice(+row.dataset.i,1);if(!lines.length)lines=[{desc:'',qty:1,rate:0}];drawLines();update()});document.querySelector('.builder').addEventListener('input',e=>{if(e.target.closest('#items'))return;update()});document.querySelector('.builder').addEventListener('change',update);$('download').onclick=()=>{if(!val('business')||!val('client')){alert('Please enter your business name and client name first.');return}window.print()};$('clear').onclick=()=>{if(!confirm('Clear all invoice details?'))return;document.querySelectorAll('.builder input,.builder textarea').forEach(x=>{if(x.id==='date')x.value=iso(new Date());else if(x.id==='due'){let d=new Date();d.setDate(d.getDate()+7);x.value=iso(d)}else if(x.id==='number')x.value='INV-001';else if(x.id==='currency')x.value='BDT';else if(x.id==='discount'||x.id==='tax'||x.id==='paid')x.value='0';else if(x.id==='footerNote')x.value='Thank you for your business.';else x.value=''});$('currency').value='BDT';setBusinessLogo('');$('logoFile').value='';try{localStorage.removeItem('invoiceStudioBusinessLogoV1')}catch{}lines=[{desc:'',qty:1,rate:0}];drawLines();update()};setBusinessLogo(businessLogo);drawLines();update();let promptEvent;if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('./service-worker.js').catch(()=>{});window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();promptEvent=e;$('install').hidden=false});$('install').onclick=async()=>{if(promptEvent){promptEvent.prompt();promptEvent=null}else alert('Use your browser menu and choose Install app or Add to Home screen.')};})();
+(function(){
+'use strict';
+var $=function(id){return document.getElementById(id);};
+var lines=[{desc:'',qty:1,rate:0}],logoData='',qrData='',selectedTemplate='classic';
+var today=new Date(),dueDate=new Date(today);dueDate.setDate(dueDate.getDate()+14);
+function iso(d){var x=new Date(d.getTime()-d.getTimezoneOffset()*60000);return x.toISOString().slice(0,10);}
+$('date').value=iso(today);$('due').value=iso(dueDate);
+function safe(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function val(id){return $(id).value.trim();}
+function num(v){return Math.max(0,Number(v)||0);}
+function dateText(v){return v?new Date(v+'T00:00:00').toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'}):'—';}
+function money(v){var code=val('currency')||'BDT';try{return new Intl.NumberFormat('en',{style:'currency',currency:code,minimumFractionDigits:2,maximumFractionDigits:2}).format(v);}catch(e){return code+' '+Number(v).toFixed(2);}}
+function text(id,v){$(id).textContent=v||'';}
+function readStored(key){try{return localStorage.getItem(key)||'';}catch(e){return '';}}
+function saveStored(key,value){try{if(value)localStorage.setItem(key,value);else localStorage.removeItem(key);}catch(e){alert('This browser could not save this image locally. It is still visible in the current invoice.');}}
+function sanitizeSvg(source){
+ var parser=new DOMParser(),doc=parser.parseFromString(source,'image/svg+xml');
+ if(doc.querySelector('parsererror'))throw new Error('Invalid SVG file');
+ var allowedTags=['svg','g','path','rect','circle','ellipse','line','polyline','polygon','defs','lineargradient','radialgradient','stop','clippath'];
+ var allowedAttrs=['xmlns','viewbox','width','height','x','y','x1','y1','x2','y2','cx','cy','r','rx','ry','d','points','fill','stroke','stroke-width','stroke-linecap','stroke-linejoin','opacity','fill-opacity','stroke-opacity','transform','offset','stop-color','stop-opacity','gradientunits','gradienttransform','id'];
+ function clean(node){
+  var tag=(node.localName||'').toLowerCase();
+  if(node.nodeType===3)return document.createTextNode(node.nodeValue);
+  if(node.nodeType!==1||allowedTags.indexOf(tag)<0)return document.createDocumentFragment();
+  var el=document.createElementNS('http://www.w3.org/2000/svg',tag);
+  Array.prototype.forEach.call(node.attributes,function(a){
+   var name=a.name.toLowerCase(),value=a.value;
+   if(allowedAttrs.indexOf(name)<0||/^on/i.test(name)||/javascript:|https?:|data:/i.test(value))return;
+   if((name==='fill'||name==='stroke')&&value.indexOf('url(')>=0&&!/^url\(#[A-Za-z0-9_-]+\)$/.test(value))return;
+   el.setAttribute(name,value);
+  });
+  Array.prototype.forEach.call(node.childNodes,function(child){var c=clean(child);if(c)el.appendChild(c);});
+  return el;
+ }
+ var svg=clean(doc.documentElement);
+ if(!svg||!svg.setAttribute)throw new Error('SVG is not supported');
+ if(!svg.getAttribute('viewBox'))svg.setAttribute('viewBox','0 0 300 120');
+ return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(svg));
+}
+function setImage(type,data,fileName){
+ var isLogo=type==='logo',img=$(isLogo?'pLogo':'pQr'),thumb=$(isLogo?'logoThumb':'qrThumb'),name=$(isLogo?'logoName':'qrName'),remove=$(isLogo?'removeLogo':'removeQr');
+ if(isLogo)logoData=data;else qrData=data;
+ if(data){img.src=data;img.hidden=false;thumb.src=data;thumb.hidden=false;name.textContent=(fileName||'Image ready')+' · visible in preview and PDF.';remove.disabled=false;}
+ else{img.removeAttribute('src');img.hidden=true;thumb.removeAttribute('src');thumb.hidden=true;name.textContent=isLogo?'Your logo appears in the invoice and PDF. PNG, JPG, WebP or SVG · max 2 MB.':'Use your own verified QR image. It stays on this device · max 2 MB.';remove.disabled=true;}
+}
+function setupUpload(type){
+ var isLogo=type==='logo',input=$(isLogo?'logoFile':'qrFile'),key=isLogo?'invoiceStudioLogoV2':'invoiceStudioQrV2';
+ input.addEventListener('change',function(){
+  var file=input.files&&input.files[0];if(!file)return;
+  if(['image/png','image/jpeg','image/webp','image/svg+xml'].indexOf(file.type)<0){alert('Please select a PNG, JPG, WebP or SVG image.');input.value='';return;}
+  if(file.size>2*1024*1024){alert('Please select an image smaller than 2 MB.');input.value='';return;}
+  var reader=new FileReader();
+  reader.onload=function(){
+   try{var result=String(reader.result||'');if(file.type==='image/svg+xml')result=sanitizeSvg(atob(result.split(',')[1]||''));setImage(type,result,file.name);saveStored(key,result);update();}
+   catch(e){alert('Could not process this image. Please use a valid PNG, JPG, WebP or SVG.');input.value='';}
+  };
+  reader.onerror=function(){alert('Could not read this image. Please try again.');input.value='';};
+  reader.readAsDataURL(file);
+ });
+ $(isLogo?'removeLogo':'removeQr').addEventListener('click',function(){setImage(type,'','');input.value='';saveStored(key,'');update();});
+}
+function drawLines(){
+ $('items').innerHTML=lines.map(function(x,i){return '<div class="items" data-i="'+i+'"><input class="desc" aria-label="Description" placeholder="Product or service" value="'+safe(x.desc)+'"><input class="qty" aria-label="Quantity" type="number" min="0" step=".01" value="'+safe(x.qty)+'"><input class="rate" aria-label="Rate" type="number" min="0" step=".01" value="'+safe(x.rate)+'"><button class="btn remove small-btn" type="button" aria-label="Remove item">×</button></div>';}).join('');
+}
+function cleanRichHTML(html){
+ var doc=new DOMParser().parseFromString('<div>'+html+'</div>','text/html'),allowed=['B','STRONG','I','EM','U','UL','OL','LI','P','BR','FONT'];
+ function walk(node){
+  if(node.nodeType===3)return document.createTextNode(node.nodeValue);
+  if(node.nodeType!==1)return document.createDocumentFragment();
+  var tag=node.tagName.toUpperCase();
+  if(allowed.indexOf(tag)<0){var frag=document.createDocumentFragment();Array.prototype.forEach.call(node.childNodes,function(ch){frag.appendChild(walk(ch));});return frag;}
+  var el=document.createElement(tag.toLowerCase());
+  if(tag==='FONT'){var size=node.getAttribute('size');if(/^[1-7]$/.test(size||''))el.setAttribute('size',size);}
+  Array.prototype.forEach.call(node.childNodes,function(ch){el.appendChild(walk(ch));});
+  return el;
+ }
+ var root=doc.body.firstChild,out=document.createElement('div');
+ if(root)Array.prototype.forEach.call(root.childNodes,function(ch){out.appendChild(walk(ch));});
+ return out.innerHTML;
+}
+function selectTemplate(name){
+ selectedTemplate=name;$('paper').className='paper tpl-'+name;
+ Array.prototype.forEach.call(document.querySelectorAll('.template-card'),function(card){card.setAttribute('aria-pressed',card.getAttribute('data-template')===name?'true':'false');});
+}
+$('templates').addEventListener('click',function(e){var card=e.target.closest('[data-template]');if(card)selectTemplate(card.getAttribute('data-template'));});
+$('items').addEventListener('input',function(e){
+ var row=e.target.closest('[data-i]');if(!row)return;var item=lines[Number(row.dataset.i)];
+ if(e.target.classList.contains('desc'))item.desc=e.target.value;
+ if(e.target.classList.contains('qty'))item.qty=e.target.value;
+ if(e.target.classList.contains('rate'))item.rate=e.target.value;
+ update();
+});
+$('items').addEventListener('click',function(e){
+ var row=e.target.closest('[data-i]');if(!row||!e.target.classList.contains('remove'))return;
+ lines.splice(Number(row.dataset.i),1);if(!lines.length)lines=[{desc:'',qty:1,rate:0}];drawLines();update();
+});
+$('add').addEventListener('click',function(){lines.push({desc:'',qty:1,rate:0});drawLines();update();});
+document.querySelector('.builder').addEventListener('input',function(e){if(e.target.closest('#items')||e.target.id==='terms')return;update();});
+document.querySelector('.builder').addEventListener('change',update);
+$('terms').addEventListener('input',update);
+document.querySelector('.toolbar').addEventListener('mousedown',function(e){if(e.target.closest('button'))e.preventDefault();});
+document.querySelector('.toolbar').addEventListener('click',function(e){
+ var btn=e.target.closest('[data-cmd]');if(!btn)return;
+ $('terms').focus();document.execCommand(btn.getAttribute('data-cmd'),false,null);update();
+});
+$('fontSize').addEventListener('change',function(){$('terms').focus();document.execCommand('fontSize',false,this.value);update();});
+function update(){
+ var subtotal=lines.reduce(function(sum,x){return sum+num(x.qty)*num(x.rate);},0);
+ var discount=subtotal*Math.min(100,num(val('discount')))/100,base=subtotal-discount,tax=base*num(val('tax'))/100,total=base+tax,paid=num(val('paid'));
+ text('pBusiness',val('business')||'Your business');text('pContact',[val('email'),val('phone')].filter(Boolean).join(' · '));text('pAddress',val('address'));
+ text('pNumber',val('number')||'INV-001');text('pDate',dateText(val('date')));text('pDue',dateText(val('due')));
+ text('pClient',val('client')||'Client name');text('pClientContact',[val('clientEmail'),val('clientPhone')].filter(Boolean).join(' · '));text('pClientAddress',val('clientAddress'));
+ text('pPaymentMethod',val('payment')||'—');text('pPaymentDetails',val('paymentDetails'));
+ var visible=lines.filter(function(x){return x.desc||num(x.rate)>0;});
+ if(!visible.length)visible=[{desc:'Your item description',qty:1,rate:0}];
+ $('pItems').innerHTML=visible.map(function(x,i){return '<tr><td>'+(i+1)+'</td><td>'+safe(x.desc||'Item')+'</td><td class="num">'+money(num(x.rate))+'</td><td class="num">'+num(x.qty)+'</td><td class="num">'+money(num(x.qty)*num(x.rate))+'</td></tr>';}).join('');
+ text('pSubtotal',money(subtotal));text('pDiscount','− '+money(discount));text('pTax',money(tax));text('pTotal',money(total));text('pPaid',money(paid));text('pBalance',money(Math.max(0,total-paid)));
+ text('pPaymentInfo',val('paymentDetails')||val('payment')||'Payment details will appear here.');
+ $('pTerms').innerHTML=cleanRichHTML($('terms').innerHTML)||'Add your terms and notes here.';
+ text('pSignature',val('signature'));text('pFooter',val('footerNote')||'Thank you for your business.');
+}
+$('download').addEventListener('click',function(){if(!val('business')||!val('client')){alert('Please enter your business name and client name first.');return;}window.print();});
+$('clear').addEventListener('click',function(){
+ if(!confirm('Clear all invoice details and selected images?'))return;
+ document.querySelectorAll('.builder input,.builder textarea').forEach(function(el){
+  if(el.id==='date')el.value=iso(new Date());
+  else if(el.id==='due'){var d=new Date();d.setDate(d.getDate()+14);el.value=iso(d);}
+  else if(el.id==='number')el.value='INV-001';
+  else if(el.id==='currency')el.value='BDT';
+  else if(['discount','tax','paid'].indexOf(el.id)>=0)el.value='0';
+  else if(el.id==='footerNote')el.value='Thank you for your business.';
+  else el.value='';
+ });
+ $('terms').innerHTML='';$('currency').value='BDT';setImage('logo','','');setImage('qr','','');$('logoFile').value='';$('qrFile').value='';
+ saveStored('invoiceStudioLogoV2','');saveStored('invoiceStudioQrV2','');lines=[{desc:'',qty:1,rate:0}];drawLines();selectTemplate('classic');update();
+});
+setupUpload('logo');setupUpload('qr');
+var logoSaved=readStored('invoiceStudioLogoV2'),qrSaved=readStored('invoiceStudioQrV2');
+if(logoSaved)setImage('logo',logoSaved,'Saved business logo');if(qrSaved)setImage('qr',qrSaved,'Saved payment QR');
+drawLines();update();
+if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('./service-worker.js').catch(function(){});
+var installPrompt=null;
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();installPrompt=e;$('install').hidden=false;});
+$('install').addEventListener('click',async function(){if(installPrompt){installPrompt.prompt();installPrompt=null;}else{alert('Use your browser menu and choose Install app or Add to Home screen.');}});
+})();
 </script></body></html>

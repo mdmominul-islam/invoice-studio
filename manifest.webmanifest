@@ -1,0 +1,12 @@
+{
+  "id": "./",
+  "name": "Invoice Studio — Free Invoice Generator",
+  "short_name": "Invoice Studio",
+  "description": "Create and print professional invoices online.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f7f4",
+  "theme_color": "#123b35",
+  "icons": []
+}

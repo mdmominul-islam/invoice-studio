@@ -1,4 +1,4 @@
-CURRENT VERSION: 1.3.0
+CURRENT VERSION: 1.3.1
 RELEASE STATUS: Build and deployment triggered by push to main; verify GitHub Actions.
 SOURCE OF TRUTH: main branch
 LIVE WEBSITE: https://mdmominul-islam.github.io/invoice-studio/

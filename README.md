@@ -1,49 +1,56 @@
 # Invoice Studio
 
-> **LATEST / CURRENT VERSION: v1.3.0 — BANGLADESH + INTERNATIONAL PAYMENT EDITION**  
+> **LATEST / CURRENT VERSION: v1.3.1 — READABILITY UPDATE**  
 > Latest source is maintained on the `main` branch.
 
 [![LATEST SOURCE](https://img.shields.io/badge/SOURCE-main%20%7C%20LATEST-success?style=for-the-badge)](https://github.com/mdmominul-islam/invoice-studio/tree/main)
-[![CURRENT RELEASE](https://img.shields.io/badge/RELEASE-v1.3.0-blue?style=for-the-badge)](https://github.com/mdmominul-islam/invoice-studio/releases/tag/v1.3.0)
+[![CURRENT RELEASE](https://img.shields.io/badge/RELEASE-v1.3.1-blue?style=for-the-badge)](https://github.com/mdmominul-islam/invoice-studio/releases/tag/v1.3.1)
 [![LIVE WEBSITE](https://img.shields.io/badge/WEBSITE-LIVE-brightgreen?style=for-the-badge)](https://mdmominul-islam.github.io/invoice-studio/)
 
-Invoice Studio is a responsive invoice generator for browsers and Windows, with six templates, live A4 preview, tax and discount calculations, and configurable Bangladesh and international payment details.
+Invoice Studio is a responsive invoice generator for browsers and Windows, with six templates, a live A4 preview, tax and discount calculations, Bangladesh and international payment options, and a more readable interface.
 
 ## Quick links
 
 - [Latest source code — main](https://github.com/mdmominul-islam/invoice-studio/tree/main)
 - [Live website](https://mdmominul-islam.github.io/invoice-studio/)
 - [Latest Windows installer](https://github.com/mdmominul-islam/invoice-studio/releases/latest)
-- [Release v1.3.0](https://github.com/mdmominul-islam/invoice-studio/releases/tag/v1.3.0)
+- [Release v1.3.1](https://github.com/mdmominul-islam/invoice-studio/releases/tag/v1.3.1)
 - [GitHub Actions](https://github.com/mdmominul-islam/invoice-studio/actions)
 
-## What's new in v1.3.0
+## What's new in v1.3.1
 
-- Separate accordion sections for Bangladesh and International payment methods.
+- Increased font sizes and line spacing across the application interface, forms, labels, buttons, payment editor, and helper text.
+- Improved readability of the live A4 invoice preview and printed / PDF invoice typography.
+- Kept the existing layouts, colours, responsive behaviour, and payment functionality.
+- Fixed an obsolete payment-preview JavaScript reference that could interrupt live invoice updates.
+- Updated the service-worker cache so browsers fetch the new interface.
+
+## Payment features (v1.3.0)
+
+- Separate Bangladesh and International payment accordion sections.
 - Bangladesh MFS options: bKash, Nagad, Rocket, Upay, and custom MFS.
 - MFS account types: Personal, Merchant, and Custom.
 - Bangladesh bank transfer fields including branch and routing number.
 - International bank transfer fields including SWIFT/BIC and optional IBAN.
 - Website / e-commerce checkout links, payment gateway URLs, card payment links, and configurable Pay Now text.
-- Add multiple payment methods; edit, delete, reorder, and choose a default method.
-- Individual QR image upload for each payment method (PNG, JPG, WebP, sanitized SVG; up to 2 MB).
-- Payment details, QR codes and clickable checkout links appear in the invoice preview and printed A4 PDF.
-- Payment methods are stored locally in the current browser / desktop app.
+- Multiple payment methods with edit, delete, reorder, and default selection.
+- Individual QR image upload for each payment method.
+- Payment details, QR codes and clickable checkout links in the invoice preview and A4 PDF.
 
 ## Existing features
 
-- Six invoice templates, custom accent/header colours, business logo upload, client and business details.
-- Multiple line items, discount, GST/VAT calculations, payment status and multiple currencies.
+- Six invoice templates, custom accent/header colours, business logo upload, business and client details.
+- Multiple line items, discount, tax calculations, payment status and multiple currencies.
 - Rich-text terms, typed signature, footer note, live A4 preview and print-to-PDF.
 - Responsive web app and Windows x64 desktop installer.
 
 ## Payment link and security notes
 
-Payment URLs are ordinary external links. The invoice does not process card payments, initiate bank transfers, or verify payment status. Only use checkout URLs from a payment provider or website you trust. Invoice data and QR images remain in local browser / desktop storage; they are not sent to an Invoice Studio server. External payment links open the payment provider's own website.
+Payment URLs are ordinary external links. The invoice does not process card payments, initiate bank transfers, or verify payment status. Only use checkout URLs from a payment provider or website you trust. Invoice data and QR images remain in local browser / desktop storage; they are not sent to an Invoice Studio server.
 
 ## Use online
 
-Open the [live website](https://mdmominul-islam.github.io/invoice-studio/), enter invoice details, add one or more payment methods, attach a separate QR to each method if needed, and use Download A4 PDF. The print dialog lets you save the invoice as a PDF.
+Open the [live website](https://mdmominul-islam.github.io/invoice-studio/), enter invoice details, add payment methods, attach individual QR codes if needed, and choose Download A4 PDF.
 
 ## Windows
 
@@ -55,7 +62,7 @@ Use the `main` branch for current source. Old release tags are retained as versi
 
 ## Privacy and limitations
 
-Payment details, invoice content and uploaded images are stored locally in the current browser or desktop app. They are not synced between devices and are not uploaded to an Invoice Studio backend. The app does not connect to bKash, Nagad, banks, Stripe, PayPal or other providers to collect or verify payments.
+Invoice details and uploaded images are stored locally in the current browser or desktop app. They are not synced between devices or uploaded to an Invoice Studio backend. The app does not connect to bKash, Nagad, banks, Stripe, PayPal or other providers to collect or verify payments.
 
 ## License
 

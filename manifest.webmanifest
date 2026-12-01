@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Invoice Studio — Advanced Invoice Generator",
   "short_name": "Invoice Studio",
-  "description": "Version 1.3.0 — Bangladesh and international payment methods, individual QR uploads, clickable checkout links and live A4 invoice preview.",
+  "description": "Version 1.3.1 — larger, more readable interface and invoice typography, Bangladesh and international payment methods, individual QR uploads and clickable checkout links.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

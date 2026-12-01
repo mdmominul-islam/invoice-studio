@@ -1,6 +1,13 @@
 # Changelog
 
-## [1.3.0] — 2026-11-30 — CURRENT
+## [1.3.1] — 2026-12-01 — CURRENT
+- Increased typography and spacing across the editor, forms, labels, buttons, payment manager and helper text.
+- Improved readability of the live A4 preview and printed / PDF invoices.
+- Preserved existing responsive layouts and invoice template designs.
+- Fixed obsolete payment-preview JavaScript reference that could interrupt live updates.
+- Updated service-worker cache to v8.
+
+## [1.3.0] — 2026-11-30
 - Added Bangladesh and International payment accordion sections.
 - Added bKash, Nagad, Rocket, Upay, custom MFS, cash and Bangladesh bank transfer options.
 - Added Personal, Merchant and Custom MFS account types.
